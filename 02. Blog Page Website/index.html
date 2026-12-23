@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sakib's Blog: a student blog about technology, programming and learning.">
+  <title>Sakib's Blog | Explore, Learn &amp; Grow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Sakib's Blog</a>
+
+      <!-- Shown only on small screens -->
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+
+      <!-- data-filter tells script.js which posts to show -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#posts" data-filter="technology">Technology</a></li>
+        <li><a href="#posts" data-filter="programming">Programming</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Images are written inside this file (the long "data:" text), so they always load.
+       To use your own photo, replace that src with a file name, e.g. src="photo.jpg" -->
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>Explore, Learn &amp; Grow</h1>
+        <p>Simple notes on technology, programming and the things I am learning as a CSE student.</p>
+        <a href="#posts" class="btn">Read the Posts</a>
+      </div>
+    </section>
+
+    <!-- ===== Featured Article ===== -->
+    <section class="section container" aria-labelledby="featured-title">
+      <h2 class="section-title" id="featured-title">Featured Article</h2>
+      <article class="featured">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSIjY2NmYmYxIi8+CjxyZWN0IHg9IjE2MCIgeT0iODAiIHdpZHRoPSI0ODAiIGhlaWdodD0iMjkwIiByeD0iMTYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmODcxNzEiLz48Y2lyY2xlIGN4PSIyMTgiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmYmJmMjQiLz48Y2lyY2xlIGN4PSIyNDQiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiMzNGQzOTkiLz48cmVjdCB4PSIyMDAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiMwZjc2NmUiLz48cmVjdCB4PSIyMzAiIHk9IjIwMCIgd2lkdGg9IjI2MCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiM5NGEzYjgiLz48cmVjdCB4PSIyMzAiIHk9IjI0MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiNmNTllMGIiLz48cmVjdCB4PSIyMzAiIHk9IjI4MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiM5NGEzYjgiLz48cmVjdCB4PSIyMDAiIHk9IjMyMCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iIzBmNzY2ZSIvPgo8L3N2Zz4K" alt="Code editor window with colored lines of code" width="800" height="450">
+        <div class="featured-body">
+          <span class="category">Learning</span>
+          <h3>How to Stay Consistent While Learning to Code</h3>
+          <p>A little practice every day is often more useful than one very long session.</p>
+          <p class="meta">By <strong>Md. Sakib Hossain</strong> &middot; <time datetime="2026-12-20">December 20, 2026</time></p>
+          <details class="read-more">
+            <summary>Read More</summary>
+            <p>Pick one <em>small</em> goal for the day, such as styling a button or writing one function. Note what you learned, and save your work with a Git commit.</p>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Recent Posts ===== -->
+    <section class="section container" id="posts">
+      <h2 class="section-title">Recent Posts</h2>
+
+      <div class="filters" aria-label="Filter posts by category">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="programming" aria-pressed="false">Programming</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+        <button type="button" class="filter-btn" data-filter="technology" aria-pressed="false">Technology</button>
+      </div>
+
+      <!-- To add a post, copy one <article> and change its text -->
+      <div class="post-grid">
+          <article class="card" data-category="programming">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSIjZGJlYWZlIi8+CjxyZWN0IHg9IjE2MCIgeT0iODAiIHdpZHRoPSI0ODAiIGhlaWdodD0iMjkwIiByeD0iMTYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmODcxNzEiLz48Y2lyY2xlIGN4PSIyMTgiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmYmJmMjQiLz48Y2lyY2xlIGN4PSIyNDQiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI0MDAiIHk9IjI2MCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSI2NCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZDRlZDgiPnsgY29kZSB9PC90ZXh0Pgo8L3N2Zz4K" alt="Code symbol inside a browser window" width="800" height="450">
+            <div class="card-body">
+              <span class="category">Programming</span>
+              <h3>Why Every Student Should Learn Programming</h3>
+              <p>Programming teaches you to break a big problem into small steps.</p>
+              <time datetime="2026-12-18">December 18, 2026</time>
+              <details class="read-more">
+                <summary>Read More</summary>
+                <p>You do not need to become a software engineer to benefit from it. Writing even a small program teaches patience, logical thinking and how to find your own mistakes.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-category="web">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSIjZmZlZGQ1Ii8+CjxyZWN0IHg9IjE2MCIgeT0iODAiIHdpZHRoPSI0ODAiIGhlaWdodD0iMjkwIiByeD0iMTYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmODcxNzEiLz48Y2lyY2xlIGN4PSIyMTgiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmYmJmMjQiLz48Y2lyY2xlIGN4PSIyNDQiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI0MDAiIHk9IjI1NSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSI1MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjMjQxMGMiPiZsdDtIVE1MLyZndDsgQ1NTPC90ZXh0Pgo8L3N2Zz4K" alt="HTML and CSS written inside a browser window" width="800" height="450">
+            <div class="card-body">
+              <span class="category">Web Development</span>
+              <h3>My Journey of Learning HTML and CSS</h3>
+              <p>What I found easy, what confused me, and what helped.</p>
+              <time datetime="2026-12-12">December 12, 2026</time>
+              <details class="read-more">
+                <summary>Read More</summary>
+                <p>HTML felt simple at first, but CSS layouts took more practice. Building small pages and changing one property at a time helped me understand Flexbox and Grid.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-category="programming">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSIjZmVmOWMzIi8+CjxyZWN0IHg9IjE2MCIgeT0iODAiIHdpZHRoPSI0ODAiIGhlaWdodD0iMjkwIiByeD0iMTYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmODcxNzEiLz48Y2lyY2xlIGN4PSIyMTgiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiNmYmJmMjQiLz48Y2lyY2xlIGN4PSIyNDQiIGN5PSIxMTAiIHI9IjgiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI0MDAiIHk9IjI4NSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMjAiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTE2MjA3Ij5KUzwvdGV4dD4KPC9zdmc+Cg==" alt="The letters JS inside a browser window" width="800" height="450">
+            <div class="card-body">
+              <span class="category">Programming</span>
+              <h3>Getting Started with JavaScript</h3>
+              <p>The first few ideas a beginner can practise.</p>
+              <time datetime="2026-12-05">December 5, 2026</time>
+              <details class="read-more">
+                <summary>Read More</summary>
+                <p>Start with variables, conditions, loops and functions. Then try changing something on a web page, such as opening a menu when a button is clicked.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-category="technology">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSIjZWRlOWZlIi8+CjxnIHN0cm9rZT0iIzZkMjhkOSIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTI3MCA5MFYzNjAiLz48cGF0aCBkPSJNMjcwIDMwMEMyNzAgMjIwIDUwMCAyNjAgNTAwIDE2MCIvPjwvZz48ZyBmaWxsPSIjZmZmIiBzdHJva2U9IiM2ZDI4ZDkiIHN0cm9rZS13aWR0aD0iMTIiPjxjaXJjbGUgY3g9IjI3MCIgY3k9IjEwMCIgcj0iMzAiLz48Y2lyY2xlIGN4PSIyNzAiIGN5PSIzNTAiIHI9IjMwIi8+PGNpcmNsZSBjeD0iNTAwIiBjeT0iMTUwIiByPSIzMCIvPjwvZz4KPC9zdmc+Cg==" alt="Diagram of a Git branch with three commits" width="800" height="450">
+            <div class="card-body">
+              <span class="category">Technology</span>
+              <h3>Why GitHub Is Important for Developers</h3>
+              <p>Save your work, track changes and share your projects.</p>
+              <time datetime="2026-11-28">November 28, 2026</time>
+              <details class="read-more">
+                <summary>Read More</summary>
+                <p>Git keeps a history of your code, and GitHub stores it online. A tidy profile with a few small projects also shows others what you have been practising.</p>
+              </details>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+      <div class="container narrow">
+        <h2 class="section-title">About This Blog</h2>
+        <p>I am <strong>Md. Sakib Hossain</strong>, a CSE student at BUBT. I started this blog to write down what I learn and to practise building websites.</p>
+        <p>Here you can read about:</p>
+        <ul>
+          <li>Basics of HTML, CSS and JavaScript</li>
+          <li>Using Git and GitHub</li>
+          <li>Study habits for programming students</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#posts" data-filter="technology">Technology</a></li>
+        <li><a href="#posts" data-filter="programming">Programming</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- Replace these with your own profile links -->
+    <ul class="footer-links">
+      <li><a href="https://github.com/your-username">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/your-username">LinkedIn</a></li>
+      <li><a href="https://www.facebook.com/your-username">Facebook</a></li>
+    </ul>
+
+    <p>&copy; 2026 Sakib's Blog. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

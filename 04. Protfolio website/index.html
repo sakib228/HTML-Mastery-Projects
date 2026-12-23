@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Md. Sakib Hossain, CSE student and aspiring web developer.">
+  <title>Md. Sakib Hossain | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Sakib<span>.dev</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero container" id="home">
+      <div>
+        <p class="greeting">Hi, I'm</p>
+        <h1>Md. Sakib Hossain</h1>
+        <p class="role">CSE Student &amp; Aspiring Web Developer</p>
+        <p>I enjoy turning what I learn into small, working websites.</p>
+        <div class="buttons">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- To use your photo, replace "SH" with: <img src="profile.jpg" alt="Md. Sakib Hossain"> -->
+      <div class="avatar">SH</div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section section-alt" id="about">
+      <div class="container narrow">
+        <h2 class="section-title">About Me</h2>
+        <p>I am a Computer Science &amp; Engineering student at Bangladesh University of Business and Technology (BUBT).</p>
+        <p>Right now I am strengthening my HTML, CSS and JavaScript by building one project at a time. I am most interested in frontend development: making pages that are clear and easy to use.</p>
+        <p>My career goal is to become a software developer.</p>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>HTML5</h3>
+            <p>Semantic elements, forms and clear page structure.</p>
+          </article>
+          <article class="card">
+            <h3>CSS3</h3>
+            <p>Styling, Flexbox, Grid and simple hover effects.</p>
+          </article>
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>Basics, events and simple DOM changes.</p>
+          </article>
+          <article class="card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Saving code history and sharing projects.</p>
+          </article>
+          <article class="card">
+            <h3>Responsive Web Design</h3>
+            <p>Layouts that work on phones, tablets and desktops.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <!-- Replace "your-username" in the GitHub links -->
+        <div class="grid">
+          <article class="card project">
+            <h3>Personal Introduction Website</h3>
+            <p>A one-page introduction with about, skills and contact sections.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+            <div class="buttons">
+              <a class="btn" href="../01-Personal-Introduction/index.html">Live Demo</a>
+              <a class="btn btn-outline" href="https://github.com/your-username/html-mastery-projects/tree/main/01-Personal-Introduction" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+          <article class="card project">
+            <h3>Blog Page</h3>
+            <p>A blog homepage with a featured article, post cards and a category filter.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+            <div class="buttons">
+              <a class="btn" href="../02-Blog-Page/index.html">Live Demo</a>
+              <a class="btn btn-outline" href="https://github.com/your-username/html-mastery-projects/tree/main/02-Blog-Page" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+          <article class="card project">
+            <h3>Registration Form</h3>
+            <p>A student registration form with validation and error messages.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+            <div class="buttons">
+              <a class="btn" href="../03-Registration-Form/index.html">Live Demo</a>
+              <a class="btn btn-outline" href="https://github.com/your-username/html-mastery-projects/tree/main/03-Registration-Form" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Learning Journey ===== -->
+    <section class="section" id="journey">
+      <div class="container narrow">
+        <h2 class="section-title">Learning Journey</h2>
+        <ol class="journey">
+          <li>
+            <div>
+              <h3>HTML Fundamentals</h3>
+              <p>Tags, semantic layout, links, images and forms.</p>
+            </div>
+            <span class="status">Practising</span>
+          </li>
+          <li>
+            <div>
+              <h3>CSS Fundamentals</h3>
+              <p>Box model, Flexbox, Grid and media queries.</p>
+            </div>
+            <span class="status">Practising</span>
+          </li>
+          <li>
+            <div>
+              <h3>JavaScript Fundamentals</h3>
+              <p>Variables, conditions, loops and functions.</p>
+            </div>
+            <span class="status">Learning</span>
+          </li>
+          <li>
+            <div>
+              <h3>DOM Manipulation</h3>
+              <p>Selecting elements and responding to events.</p>
+            </div>
+            <span class="status">Learning</span>
+          </li>
+          <li>
+            <div>
+              <h3>API &amp; Fetch</h3>
+              <p>Getting data from a server and showing it on a page.</p>
+            </div>
+            <span class="status">Up next</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container narrow">
+        <h2 class="section-title">Contact</h2>
+        <p class="note">This form is a practice demo and does not send messages. Please reach me through the links below.</p>
+
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" maxlength="50" autocomplete="name" aria-describedby="name-error">
+          <span class="error" id="name-error" aria-live="polite"></span>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" maxlength="80" autocomplete="email" aria-describedby="email-error">
+          <span class="error" id="email-error" aria-live="polite"></span>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" maxlength="500" aria-describedby="message-error"></textarea>
+          <span class="error" id="message-error" aria-live="polite"></span>
+
+          <!-- script.js enables this button -->
+          <button type="submit" class="btn" id="sendBtn" disabled>Send Message</button>
+          <p class="success" id="formStatus" role="status"></p>
+        </form>
+
+        <p class="social">
+          <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Md. Sakib Hossain. All rights reserved.</p>
+    <a href="#home">Back to top &uarr;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

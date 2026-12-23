@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <header class="page-header">
+      <h1>Student Registration</h1>
+      <p>Fill in your personal, academic and account details, then press Submit. All fields are required.</p>
+    </header>
+
+    <!-- Shown by script.js after a valid submission -->
+    <div class="success" id="successMessage" role="status" tabindex="-1" hidden></div>
+
+    <form id="registrationForm">
+
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="fullName" type="text" minlength="3" maxlength="50" autocomplete="name" required aria-describedby="fullName-error">
+            <span class="error" id="fullName-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" maxlength="80" autocomplete="email" placeholder="name@example.com" required aria-describedby="email-error">
+            <span class="error" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" pattern="\+?[0-9]{10,14}" maxlength="15" autocomplete="tel" placeholder="01XXXXXXXXX" required aria-describedby="phone-error">
+            <small class="hint">Digits only, 10 to 14. A + at the start is allowed.</small>
+            <span class="error" id="phone-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input id="dob" name="dob" type="date" min="1950-01-01" autocomplete="bday" required aria-describedby="dob-error">
+            <span class="error" id="dob-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <span class="group-label" id="gender-label">Gender</span>
+            <div class="radio-group" role="radiogroup" aria-labelledby="gender-label" aria-describedby="gender-error">
+              <label><input type="radio" name="gender" value="male" required> Male</label>
+              <label><input type="radio" name="gender" value="female"> Female</label>
+              <label><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+            <span class="error" id="gender-error" aria-live="polite"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Academic Information</legend>
+
+          <div class="field">
+            <label for="studentId">Student ID</label>
+            <input id="studentId" name="studentId" type="text" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15" required aria-describedby="studentId-error">
+            <small class="hint">6 to 15 digits.</small>
+            <span class="error" id="studentId-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="department">Department</label>
+            <select id="department" name="department" required aria-describedby="department-error">
+              <option value="">Select department</option>
+              <option value="cse">CSE (Computer Science)</option>
+              <option value="eee">EEE (Electrical)</option>
+              <option value="civil">Civil Engineering</option>
+              <option value="bba">Business Administration</option>
+              <option value="english">English</option>
+            </select>
+            <span class="error" id="department-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="semester">Current Semester</label>
+            <select id="semester" name="semester" required aria-describedby="semester-error">
+              <option value="">Select semester</option>
+              <option value="1">Semester 1</option>
+              <option value="2">Semester 2</option>
+              <option value="3">Semester 3</option>
+              <option value="4">Semester 4</option>
+              <option value="5">Semester 5</option>
+              <option value="6">Semester 6</option>
+              <option value="7">Semester 7</option>
+              <option value="8">Semester 8</option>
+              <option value="9">Semester 9</option>
+              <option value="10">Semester 10</option>
+              <option value="11">Semester 11</option>
+              <option value="12">Semester 12</option>
+            </select>
+            <span class="error" id="semester-error" aria-live="polite"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Information</legend>
+
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" minlength="4" maxlength="20" pattern="[A-Za-z0-9_]+" autocomplete="username" required aria-describedby="username-error">
+            <small class="hint">4 to 20 letters, numbers or underscores.</small>
+            <span class="error" id="username-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="8" maxlength="32" autocomplete="new-password" required aria-describedby="password-error">
+            <small class="hint">At least 8 characters.</small>
+            <span class="error" id="password-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Confirm Password</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" maxlength="32" autocomplete="new-password" required aria-describedby="confirmPassword-error">
+            <span class="error" id="confirmPassword-error" aria-live="polite"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Information</legend>
+
+          <div class="field">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3" minlength="10" maxlength="200" required aria-describedby="address-error"></textarea>
+            <span class="error" id="address-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label class="checkbox">
+              <input type="checkbox" name="terms" id="terms" required aria-describedby="terms-error">
+              I agree to the Terms and Conditions
+            </label>
+            <small class="hint">This is a practice form. Nothing you type is sent or saved.</small>
+            <span class="error" id="terms-error" aria-live="polite"></span>
+          </div>
+        </fieldset>
+
+      <div class="buttons">
+          <!-- script.js enables this button, so nothing is sent if JavaScript is off -->
+          <button type="submit" id="submitBtn" class="btn btn-primary" disabled>Submit</button>
+          <button type="reset" class="btn btn-secondary">Reset</button>
+        </div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
