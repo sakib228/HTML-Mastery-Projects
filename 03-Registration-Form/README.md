@@ -2,6 +2,10 @@
 
 A frontend-only practice project for HTML forms, CSS styling and basic JavaScript validation.
 
+| # | Project Name | Live Demo |
+|---|---|---|
+| 03 | Registration Form | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/03-Registration-Form/) |
+
 ## Features
 
 - Personal, academic, account and additional information sections
