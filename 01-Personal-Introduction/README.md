@@ -1,7 +1,10 @@
-<<<<<<< HEAD
 # Personal Introduction Website
 
 A simple, responsive personal website built while learning web development.
+
+| # | Project Name | Live Demo |
+|---|---|---|
+| 01 | Personal Introduction Website | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/01.%20Personal%20Introduction%20Website/) |
 
 ## Features
 
