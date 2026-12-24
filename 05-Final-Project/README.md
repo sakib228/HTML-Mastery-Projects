@@ -2,6 +2,10 @@
 
 A small web app for organizing tasks and tracking a daily study goal.
 
+| # | Project Name | Live Demo |
+|---|---|---|
+| 05 | Final Project | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/05-Final-Project/) |
+
 ## Features
 
 - Add, complete, delete and filter tasks
