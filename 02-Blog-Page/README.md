@@ -2,6 +2,10 @@
 
 A simple, responsive blog homepage ("Sakib's Blog") built to practise HTML, CSS and a little JavaScript.
 
+| # | Project Name | Live Demo |
+|---|---|---|
+| 02 | Blog Page | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/02-Blog-Page/) |
+
 ## Features
 
 - Hero section, featured article, four blog cards, about section and footer
