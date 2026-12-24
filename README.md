@@ -17,11 +17,11 @@
 
 | # | Project Name | Live Demo |
 |---|---|---|
-| 01 | Personal Introduction Website | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/01.%20Personal%20Introduction%20Website/) |
-| 02 | Blog Page Website | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/02.%20Blog%20Page%20Website/) |
-| 03 | Registration Form Website | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/03.%20Registration%20Form%20Website/) |
-| 04 | Portfolio Website | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/04.%20Protfolio%20website/) |
-| 05 | Final Practical Website | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/05.%20Final%20Practical%20Website/) |
+| 01 | Personal Introduction | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/01-Personal-Introduction/) |
+| 02 | Blog Page | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/02-Blog-Page/) |
+| 03 | Registration Form | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/03-Registration-Form/) |
+| 04 | Portfolio | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/04-Portfolio/) |
+| 05 | Final Project | [Live Demo](https://sakib228.github.io/HTML-Mastery-Projects/05-Final-Project/) |
 
 ## 📖 About This Repository
 
